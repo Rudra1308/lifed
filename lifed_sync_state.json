@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-12-23T22:18:51.477758",
+  "last_synced": "2026-12-23T22:20:47.953822",
   "last_brief_sent_date": null,
   "quote_config": {
     "example_quote": "the more you persist, the more you conquer.",
@@ -16,5 +16,14 @@
     }
   ],
   "projects": [],
-  "tasks": []
+  "tasks": [
+    {
+      "id": "f42904c8-7c42-42be-a8f4-9ec08f767e50",
+      "title": "apply for the internships",
+      "priority": "high",
+      "estimated_duration": 30,
+      "deadline": null,
+      "status": "todo"
+    }
+  ]
 }
