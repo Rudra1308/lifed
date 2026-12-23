@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-12-23T21:21:36.866172",
+  "last_synced": "2026-12-23T22:18:35.048386",
   "last_brief_sent_date": null,
   "quote_config": {
     "example_quote": "the more you persist, the more you conquer.",
@@ -15,14 +15,6 @@
       "status": "active"
     }
   ],
-  "projects": [
-    {
-      "id": "33c2625f-8b5f-4a70-937b-fed7d055c1f6",
-      "title": "GET A REMOTE JOB/INTERNSHIP",
-      "status": "active",
-      "total_tasks": 1,
-      "completed_tasks": 1
-    }
-  ],
+  "projects": [],
   "tasks": []
 }
