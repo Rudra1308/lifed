@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-11-19T13:04:38.252214",
+  "last_synced": "2026-12-23T21:21:36.866172",
   "last_brief_sent_date": null,
   "quote_config": {
     "example_quote": "the more you persist, the more you conquer.",
@@ -21,25 +21,8 @@
       "title": "GET A REMOTE JOB/INTERNSHIP",
       "status": "active",
       "total_tasks": 1,
-      "completed_tasks": 0
+      "completed_tasks": 1
     }
   ],
-  "tasks": [
-    {
-      "id": "f8f02450-7d73-485e-8a3f-324f4e9c90c4",
-      "title": "study for exam !!!",
-      "priority": "high",
-      "estimated_duration": 30,
-      "deadline": "2026-11-15",
-      "status": "todo"
-    },
-    {
-      "id": "ff202aa5-b8d3-447f-bcaf-c8d33f65b74c",
-      "title": "implement all the fucking saved reels",
-      "priority": "medium",
-      "estimated_duration": 60,
-      "deadline": "2026-11-10",
-      "status": "todo"
-    }
-  ]
+  "tasks": []
 }
